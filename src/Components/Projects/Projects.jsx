@@ -11,8 +11,24 @@ import theqaInvest from '../../../assets/theqaInvest.png'
 const Projects = ({ language }) => {
   // Projects data
   const projectsData = [
-    {
+      {
       id: 1,
+      title: 'mubaader services',
+      image: mubaaderServices,
+      description: language ? 'موقع خدمات يقدم عروض متعددة بتصميم جذاب ومتجاوب يسهل التنقل.' : 'A services website offering various packages with an attractive and responsive design for easy navigation.',
+      tags: ['HTML', 'CSS', 'JS', 'React'],
+      demoLink: 'https://mubaader.com/',
+    },
+    {
+      id: 2,
+      title: 'THEQA -INVESTS',
+      image: theqaInvest,
+      description: language ? 'موقع تعريفي احترافي لشركة "ثقة إنفست" يقدم معلومات واضحة عن خدمات الاستثمار، متجاوب يبرز الهوية المؤسسية.' : 'A professional landing page for "Theqa Invest" showcasing investment services, responsive design that reflects the brand’s identity.',
+      tags: ['HTML', 'CSS', 'Taliwind', 'JS', 'React'],
+      demoLink: 'https://theqainvest.com/',
+    },
+    {
+      id: 3,
       title: 'RAYQA E-Commerce',
       image: raqya,
       description: language ? 'موقع احترافي لعرض الأعمال لموقع ملابس عصري يوفر تجربة تسوق سهلة وتصميم متجاوب مع جميع الأجهزة' : 'Modern fashion website offering a smooth shopping experience and responsive design.',
@@ -20,7 +36,7 @@ const Projects = ({ language }) => {
       demoLink: 'https://raqya.store/',
     },
     {
-      id: 2,
+      id: 4,
       title: 'INANC E-Commerce',
       image: inanc,
       description: language ? 'موقع احترافي لعرض الأعمالموقع ملابس عصري يوفر تجربة تسوق سهلة وتصميم متجاوب مع جميع الأجهزة' : 'Modern fashion website offering a smooth shopping experience and responsive design.',
@@ -28,7 +44,7 @@ const Projects = ({ language }) => {
       demoLink: 'https://inanckw.com/',
     },
     {
-      id: 3,
+      id: 5,
       title: 'Serelle E-commerce',
       image: serelle,
       description: language ? 'موقع احترافي لعرض الأعمالموقع ملابس عصري يوفر تجربة تسوق سهلة وتصميم متجاوب مع جميع الأجهزة' : 'Modern fashion website offering a smooth shopping experience and responsive design.',
@@ -36,28 +52,12 @@ const Projects = ({ language }) => {
       demoLink: 'https://serellekw.com',
     },
     {
-      id: 4,
+      id: 6,
       title: 'N21 E-commerce',
       image: n21,
       description: language ? 'موقع احترافي لعرض الأعمالموقع ملابس عصري يوفر تجربة تسوق سهلة وتصميم متجاوب مع جميع الأجهزة' : 'Modern fashion website offering a smooth shopping experience and responsive design.',
       tags: ['Shopify'],
       demoLink: 'https://N21kw.com',
-    },
-    {
-      id: 5,
-      title: 'mubaader services',
-      image: mubaaderServices,
-      description: language ? 'موقع خدمات يقدم عروض متعددة بتصميم جذاب ومتجاوب يسهل التنقل.' : 'A services website offering various packages with an attractive and responsive design for easy navigation.',
-      tags: ['HTML', 'CSS', 'JS', 'React'],
-      demoLink: 'https://mubaader-services.vercel.app/',
-    },
-    {
-      id: 6,
-      title: 'THEQA -INVESTS',
-      image: theqaInvest,
-      description: language ? 'موقع تعريفي احترافي لشركة "ثقة إنفست" يقدم معلومات واضحة عن خدمات الاستثمار، متجاوب يبرز الهوية المؤسسية.' : 'A professional landing page for "Theqa Invest" showcasing investment services, responsive design that reflects the brand’s identity.',
-      tags: ['HTML', 'CSS', 'Taliwind', 'JS', 'React'],
-      demoLink: 'https://theqa-invest.vercel.app/',
     },
   ];
 
